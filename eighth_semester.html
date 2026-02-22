@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RGPV 8th Semester Notes | Computer Science</title>
+  
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <style>
+    body {
+      padding-top: 80px;
+      background-color: #f4f7f6;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    /* --- Navbar Style --- */
+    .navbar-brand {
+      font-weight: 700;
+    }
+    
+    /* --- Header Section (Green Theme for 8th Sem - Final Year) --- */
+    .page-header {
+      /* Success Green Gradient */
+      background: linear-gradient(135deg, #0f5132, #198754); 
+      color: white;
+      padding: 60px 0;
+      border-radius: 0 0 50% 50% / 20px;
+      margin-bottom: 50px;
+      text-align: center;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+    }
+
+    /* --- Subject Card Style --- */
+    .subject-card {
+      border: none;
+      border-radius: 15px;
+      background: #fff;
+      transition: all 0.3s ease;
+      height: 100%;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .subject-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 30px rgba(25, 135, 84, 0.25); /* Green Shadow */
+    }
+
+    .card-icon {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+      margin-bottom: 20px;
+    }
+
+    /* Colors for specific subjects */
+    .icon-soft { background: #d1e7dd; color: #198754; }   /* Green */
+    .icon-web { background: #cfe2ff; color: #0d6efd; }    /* Blue */
+    .icon-project { background: #ffecb5; color: #fd7e14; } /* Orange/Gold for Project */
+    .icon-viva { background: #f8d7da; color: #dc3545; }   /* Red */
+
+    .btn-download {
+      width: 100%;
+      margin-top: 10px;
+      border-radius: 50px;
+      font-weight: 600;
+      background-color: #198754; /* Green Button */
+      border-color: #198754;
+      color: white;
+    }
+    
+    .btn-download:hover {
+      background-color: #146c43;
+      border-color: #146c43;
+      color: white;
+    }
+
+    /* --- Footer --- */
+    footer {
+      margin-top: 80px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">RGPV Notes</a>
+      
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html#semesters">
+              <i class="bi bi-arrow-left-circle me-1"></i> Back to Semesters
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="index.html#contact">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="page-header">
+    <div class="container">
+      <h1 class="fw-bold display-5">8th Semester Notes</h1>
+      <p class="lead opacity-90">Major Project, Electives & Final Viva</p>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="row g-4 justify-content-center">
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card subject-card p-4">
+          <div class="card-body text-center">
+            <div class="card-icon icon-soft mx-auto">
+              <i class="bi bi-cpu"></i>
+            </div>
+            <h5 class="fw-bold">Soft Computing</h5>
+            <p class="text-secondary small">Code: CS-801 (Elective)</p>
+            <hr>
+            <a href="#" class="btn btn-download">
+              <i class="bi bi-file-earmark-arrow-down me-2"></i>Download Notes
+            </a>
+            <div class="row g-2 mt-1">
+              <div class="col-6">
+                <a href="#" class="btn btn-outline-secondary btn-sm w-100 rounded-pill">Syllabus</a>
+              </div>
+              <div class="col-6">
+                <a href="#" class="btn btn-outline-secondary btn-sm w-100 rounded-pill">PYQs</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card subject-card p-4">
+          <div class="card-body text-center">
+            <div class="card-icon icon-web mx-auto">
+              <i class="bi bi-globe2"></i>
+            </div>
+            <h5 class="fw-bold">Web Engineering</h5>
+            <p class="text-secondary small">Code: CS-802 (Open Elective)</p>
+            <hr>
+            <a href="#" class="btn btn-download">
+              <i class="bi bi-file-earmark-arrow-down me-2"></i>Download Notes
+            </a>
+            <div class="row g-2 mt-1">
+              <div class="col-6">
+                <a href="#" class="btn btn-outline-secondary btn-sm w-100 rounded-pill">Syllabus</a>
+              </div>
+              <div class="col-6">
+                <a href="#" class="btn btn-outline-secondary btn-sm w-100 rounded-pill">PYQs</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card subject-card p-4">
+          <div class="card-body text-center">
+            <div class="card-icon icon-project mx-auto">
+              <i class="bi bi-trophy-fill"></i>
+            </div>
+            <h5 class="fw-bold">Major Project - II</h5>
+            <p class="text-secondary small">Code: CS-805</p>
+            <hr>
+            <a href="#" class="btn btn-download">
+              <i class="bi bi-file-earmark-pdf-fill me-2"></i>Project Report Guide
+            </a>
+            <div class="row g-2 mt-1">
+              <div class="col-12">
+                <a href="#" class="btn btn-outline-secondary btn-sm w-100 rounded-pill">Presentation Tips</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card subject-card p-4">
+          <div class="card-body text-center">
+            <div class="card-icon icon-viva mx-auto">
+              <i class="bi bi-people-fill"></i>
+            </div>
+            <h5 class="fw-bold">Group Discussion / Viva</h5>
+            <p class="text-secondary small">Code: CS-806</p>
+            <hr>
+            <a href="#" class="btn btn-download">
+              <i class="bi bi-mic-fill me-2"></i>Interview Questions
+            </a>
+            <div class="row g-2 mt-1">
+              <div class="col-12">
+                <a href="#" class="btn btn-outline-secondary btn-sm w-100 rounded-pill">Viva Tips</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <footer class="bg-dark text-light py-4 text-center">
+    <div class="container">
+      <p class="mb-0">© 2026 RGPV Notes. Not an official website.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

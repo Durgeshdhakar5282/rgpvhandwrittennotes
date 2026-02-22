@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RGPV 4th Semester Notes | Computer Science</title>
+  
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <style>
+    body {
+      padding-top: 80px;
+      background-color: #f4f7f6;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    /* --- Navbar Style --- */
+    .navbar-brand {
+      font-weight: 700;
+    }
+    
+    /* --- Header Section (Indigo Theme for 4th Sem) --- */
+    .page-header {
+      background: linear-gradient(135deg, #6610f2, #4c0bce); /* Deep Indigo */
+      color: white;
+      padding: 60px 0;
+      border-radius: 0 0 50% 50% / 20px;
+      margin-bottom: 50px;
+      text-align: center;
+    }
+
+    /* --- Subject Card Style --- */
+    .subject-card {
+      border: none;
+      border-radius: 15px;
+      background: #fff;
+      transition: all 0.3s ease;
+      height: 100%;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .subject-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 30px rgba(102, 16, 242, 0.15); /* Indigo Shadow */
+    }
+
+    .card-icon {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+      margin-bottom: 20px;
+    }
+
+    /* Colors for specific subjects */
+    .icon-maths { background: #e0cffc; color: #6f42c1; } /* Maths - Purple */
+    .icon-ada { background: #f8d7da; color: #dc3545; }   /* ADA - Red */
+    .icon-se { background: #d1e7dd; color: #198754; }    /* Soft Eng - Green */
+    .icon-coa { background: #fff3cd; color: #fd7e14; }   /* COA - Orange */
+    .icon-os { background: #cfe2ff; color: #0d6efd; }    /* OS - Blue */
+
+    .btn-download {
+      width: 100%;
+      margin-top: 10px;
+      border-radius: 50px;
+      font-weight: 600;
+      background-color: #6610f2; /* Indigo Button */
+      border-color: #6610f2;
+    }
+    
+    .btn-download:hover {
+      background-color: #520dc2;
+      border-color: #520dc2;
+    }
+
+    /* --- Footer --- */
+    footer {
+      margin-top: 80px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">RGPV Notes</a>
+      
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html#semesters">
+              <i class="bi bi-arrow-left-circle me-1"></i> Back to Semesters
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="index.html#contact">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="page-header">
+    <div class="container">
+      <h1 class="fw-bold display-5">4th Semester Notes</h1>
+      <p class="lead opacity-75">Computer Science & Engineering (Core Subjects)</p>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="row g-4 justify-content-center">
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card subject-card p-4">
+          <div class="card-body text-center">
+            <div class="card-icon icon-maths mx-auto">
+              <i class="bi bi-infinity"></i>
+            </div>
+            <h5 class="fw-bold">Mathematics-III</h5>
+            <p class="text-secondary small">Code: BT-401</p>
+            <hr>
+            <a href="#" class="btn btn-primary btn-download">
+              <i class="bi bi-file-earmark-arrow-down me-2"></i>Download Notes
+            </a>
+            <div class="row g-2 mt-1">
+              <div class="col-6">
+                <a href="#" class="btn btn-outline-secondary btn-sm w-100 rounded-pill">Syllabus</a>
+              </div>
+              <div class="col-6">
+                <a href="#" class="btn btn-outline-secondary btn-sm w-100 rounded-pill">PYQs</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card subject-card p-4">
+          <div class="card-body text-center">
+            <div class="card-icon icon-ada mx-auto">
+              <i class="bi bi-graph-up-arrow"></i>
+            </div>
+            <h5 class="fw-bold">Analysis Design of Algo</h5>
+            <p class="text-secondary small">Code: CS-402</p>
+            <hr>
+            <a href="#" class="btn btn-primary btn-download">
+              <i class="bi bi-file-earmark-arrow-down me-2"></i>Download Notes
+            </a>
+            <div class="row g-2 mt-1">
+              <div class="col-6">
+                <a href="#" class="btn btn-outline-secondary btn-sm w-100 rounded-pill">Syllabus</a>
+              </div>
+              <div class="col-6">
+                <a href="#" class="btn btn-outline-secondary btn-sm w-100 rounded-pill">PYQs</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card subject-card p-4">
+          <div class="card-body text-center">
+            <div class="card-icon icon-se mx-auto">
+              <i class="bi bi-gear-wide-connected"></i>
+            </div>
+            <h5 class="fw-bold">Software Engineering</h5>
+            <p class="text-secondary small">Code: CS-403</p>
+            <hr>
+            <a href="#" class="btn btn-primary btn-download">
+              <i class="bi bi-file-earmark-arrow-down me-2"></i>Download Notes
+            </a>
+            <div class="row g-2 mt-1">
+              <div class="col-6">
+                <a href="#" class="btn btn-outline-secondary btn-sm w-100 rounded-pill">Syllabus</a>
+              </div>
+              <div class="col-6">
+                <a href="#" class="btn btn-outline-secondary btn-sm w-100 rounded-pill">PYQs</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card subject-card p-4">
+          <div class="card-body text-center">
+            <div class="card-icon icon-coa mx-auto">
+              <i class="bi bi-cpu-fill"></i>
+            </div>
+            <h5 class="fw-bold">Computer Org. & Arch.</h5>
+            <p class="text-secondary small">Code: CS-404</p>
+            <hr>
+            <a href="#" class="btn btn-primary btn-download">
+              <i class="bi bi-file-earmark-arrow-down me-2"></i>Download Notes
+            </a>
+            <div class="row g-2 mt-1">
+              <div class="col-6">
+                <a href="#" class="btn btn-outline-secondary btn-sm w-100 rounded-pill">Syllabus</a>
+              </div>
+              <div class="col-6">
+                <a href="#" class="btn btn-outline-secondary btn-sm w-100 rounded-pill">PYQs</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card subject-card p-4">
+          <div class="card-body text-center">
+            <div class="card-icon icon-os mx-auto">
+              <i class="bi bi-window-desktop"></i>
+            </div>
+            <h5 class="fw-bold">Operating Systems</h5>
+            <p class="text-secondary small">Code: CS-405</p>
+            <hr>
+            <a href="#" class="btn btn-primary btn-download">
+              <i class="bi bi-file-earmark-arrow-down me-2"></i>Download Notes
+            </a>
+            <div class="row g-2 mt-1">
+              <div class="col-6">
+                <a href="#" class="btn btn-outline-secondary btn-sm w-100 rounded-pill">Syllabus</a>
+              </div>
+              <div class="col-6">
+                <a href="#" class="btn btn-outline-secondary btn-sm w-100 rounded-pill">PYQs</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <footer class="bg-dark text-light py-4 text-center">
+    <div class="container">
+      <p class="mb-0">© 2026 RGPV Notes. Not an official website.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

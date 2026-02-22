@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RGPV B.Tech Computer Science Handwritten Notes (1st–8th Sem) | PDFs & PYQs</title>
+  
+  <meta name="description" content="Download RGPV B.Tech Computer Science handwritten notes, PDFs, syllabus, PYQs and mid-sem papers for 1st to 8th semester. Free study material for RGPV students.">
+  <meta name="keywords" content="rgpv notes, rgpv btech cs notes, rgpv handwritten notes, rgpv computer science pdf, rgpv pyqs, rgpv syllabus">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="RGPV Notes">
+  
+  <meta property="og:title" content="RGPV B.Tech Computer Science Handwritten Notes">
+  <meta property="og:description" content="Free handwritten notes, PDFs and PYQs for RGPV CS students (1st–8th Semester).">
+  <meta property="og:url" content="https://rgpvcsenotes.netlify.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://rgpvcsenotes.netlify.app/d1.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  
+  <link rel="icon" type="image/x-icon" href="RGPVLOGO.jpeg">
+  <link rel="canonical" href="https://rgpvcsenotes.netlify.app/">
+  
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <style>
+    /* --- 1. SMOOTH SCROLL & BODY STYLE --- */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      padding-top: 80px; /* Navbar overlap fix */
+      background-color: #f4f7f6;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    /* --- 2. NAVBAR SCROLLSPY EFFECT --- */
+    .navbar-nav .nav-link.active {
+      color: #fff !important;
+      font-weight: 700;
+      position: relative;
+    }
+
+    .navbar-nav .nav-link.active::after {
+      content: '';
+      position: absolute;
+      left: 10px;
+      right: 10px;
+      bottom: 5px;
+      height: 3px;
+      background-color: #0d6efd;
+      border-radius: 2px;
+      transition: all 0.3s ease-in-out;
+    }
+
+    .navbar-nav .nav-item {
+      margin: 0 5px;
+    }
+
+    /* --- 3. CAROUSEL & CARDS --- */
+    .carousel-item img {
+      height: 400px;
+      object-fit: cover;
+      object-position: center;
+      width: 100%;
+    }
+
+    .card {
+      border: none;
+      border-radius: 12px;
+      transition: all 0.4s ease;
+      overflow: hidden;
+      background: white;
+    }
+
+    .card img {
+      transition: transform 0.5s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 35px rgba(0, 150, 200, 0.35);
+      background: linear-gradient(135deg, #dff6ff, #bde6f6);
+    }
+
+    .card:hover img {
+      transform: scale(1.1);
+    }
+
+    /* Buttons */
+    .btn-primary { background-color: #0056b3 !important; border-color: #0056b3 !important; }
+    .btn-success { background-color: #146c43 !important; border-color: #146c43 !important; }
+    .btn-danger { background-color: #b02a37 !important; border-color: #b02a37 !important; }
+    .carousel-caption .btn { font-weight: 600; }
+
+    /* Semester Card Styles */
+    .semester-card {
+      transition: all 0.3s ease;
+      background: #fff;
+    }
+    .semester-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.1) !important;
+    }
+
+    .icon-circle {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto;
+    }
+
+    /* Colors */
+    .bg-indigo { background-color: rgba(111, 66, 193, 0.1); }
+    .text-indigo { color: #6f42c1; }
+    .btn-outline-indigo { color: #6f42c1; border: 1px solid #6f42c1; }
+    .btn-outline-indigo:hover { background-color: #6f42c1; color: #fff; }
+
+    /* Scroll Margin Fix */
+    section, #home {
+      scroll-margin-top: 100px;
+    }
+  </style>
+</head>
+ 
+<body data-bs-spy="scroll" data-bs-target="#main-navbar" data-bs-offset="100" tabindex="0">
+
+  <nav id="main-navbar" class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#home">RGPV Notes</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-label="Toggle navigation menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#why-us">Why Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#semesters">Semesters</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact Us</a></li>
+        </ul>
+
+        <form class="d-flex">
+          <input class="form-control me-2" type="search" placeholder="Search">
+          <button class="btn btn-outline-light" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <div id="home" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="3000">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#home" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#home" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#home" data-bs-slide-to="2"></button>
+    </div>
+
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="d1-1280.webp" srcset="d1-640.webp 640w, d1-960.webp 960w, d1-1280.webp 1280w, d1-1920.webp 1920w" sizes="(max-width: 768px) 100vw, 1200px" alt="RGPV Notes Slide 1" width="1920" height="1080" fetchpriority="high" loading="eager">
+        <div class="carousel-caption d-none d-md-block">
+            <h2>Download RGPV Computer Science Handwritten Notes</h2>
+          <a class="btn btn-primary" href="#semesters">Get Started</a>
+          <a class="btn btn-success" href="https://drive.google.com/drive/folders/1V-Jpg0Eg8mRndUfRzEFf76o9N1oufRTz">Explore Notes</a>
+          <a class="btn btn-danger" href="#about">Learn More</a>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="d2-1280.webp" srcset="d2-640.webp 640w, d2-960.webp 960w, d2-1280.webp 1280w, d2-1920.webp 1920w" sizes="(max-width: 768px) 100vw, 1200px" alt="RGPV Notes Slide 2" width="1920" height="1080" loading="lazy">
+        <div class="carousel-caption d-none d-md-block">
+            <h2>Exam Oriented Study Material</h2>
+          <a class="btn btn-primary" href="#semesters">Get Started</a>
+          <a class="btn btn-success" href="https://drive.google.com/drive/folders/1V-Jpg0Eg8mRndUfRzEFf76o9N1oufRTz">Explore Notes</a>
+          <a class="btn btn-danger" href="#about">Learn More</a>
+        </div>
+      </div>
+      <div class="carousel-item">
+       <img src="d3-1280.webp" srcset="d3-640.webp 640w, d3-960.webp 960w, d3-1280.webp 1280w, d3-1920.webp 1920w" sizes="(max-width: 768px) 100vw, 1200px" alt="RGPV Notes Slide 3" width="1920" height="1080" loading="lazy">
+        <div class="carousel-caption d-none d-md-block">
+            <h2>Access Notes Anywhere, Anytime</h2>
+          <a class="btn btn-primary" href="#semesters">Get Started</a>
+          <a class="btn btn-success" href="https://drive.google.com/drive/folders/1V-Jpg0Eg8mRndUfRzEFf76o9N1oufRTz">Explore Notes</a>
+          <a class="btn btn-danger" href="#about">Learn More</a>
+        </div>
+      </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#home" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#home" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+  
+  <section class="py-5 bg-light" id="about">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 mb-4 mb-lg-0">
+          <img src="https://img.freepik.com/free-vector/book-readers-concept_74855-6263.jpg" class="img-fluid rounded-4 shadow-sm" alt="About RGPV Notes">
+        </div>
+        <div class="col-lg-6">
+          <h6 class="text-primary fw-bold text-uppercase">About Us</h6>
+          <h2 class="fw-bold display-6 mb-4">Empowering RGPV Students to <span class="text-primary">Score Higher</span></h2>
+          <p class="text-secondary lead">Welcome to <strong>RGPV Notes</strong>, your one-stop digital library dedicated to B.Tech Computer Science students.</p>
+          <p class="text-secondary">We provide <strong>high-quality handwritten notes</strong>, PDFs, and PYQs based on the latest <strong>AICTE & CBCS grading system</strong>.</p>
+  
+          <div class="row mt-4">
+            <div class="col-md-6 mb-3">
+              <div class="d-flex align-items-center">
+                <div class="bg-primary bg-opacity-10 p-2 rounded-circle text-primary me-3"><i class="bi bi-check-circle-fill"></i></div>
+                <div><h6 class="fw-bold mb-0">Exam Oriented</h6><small class="text-secondary">Concise & to the point</small></div>
+              </div>
+            </div>
+            <div class="col-md-6 mb-3">
+              <div class="d-flex align-items-center">
+                <div class="bg-success bg-opacity-10 p-2 rounded-circle text-success me-3"><i class="bi bi-wallet-fill"></i></div>
+                <div><h6 class="fw-bold mb-0">100% Free</h6><small class="text-secondary">No hidden charges</small></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why-us" class="py-5 bg-white">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h6 class="text-primary fw-bold text-uppercase ls-md">Why Choose Us?</h6>
+      <h2 class="fw-bold display-6">Features We Provide</h2>
+      <div class="mx-auto mt-2" style="width: 60px; height: 3px; background: #4361ee;"></div>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4 text-center">
+        <div class="feature-card p-4 h-100">
+          <div class="icon-blob bg-blue-subtle text-primary mb-4 mx-auto"><i class="bi bi-currency-rupee fs-3"></i></div>
+          <h5 class="fw-bold mb-3">COMPLETELY FREE !!!</h5>
+          <p class="text-secondary small">No mandatory fee. Use our services without paying a single rupee.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 text-center">
+        <div class="feature-card p-4 h-100">
+          <div class="icon-blob bg-orange-subtle text-warning mb-4 mx-auto"><i class="bi bi-person-fill-add fs-3"></i></div>
+          <h5 class="fw-bold mb-3">NO REGISTRATION!</h5>
+          <p class="text-secondary small">No registration required. Everything is available freely.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 text-center">
+        <div class="feature-card p-4 h-100">
+          <div class="icon-blob bg-pink-subtle text-danger mb-4 mx-auto"><i class="bi bi-phone fs-3"></i></div>
+          <h5 class="fw-bold mb-3">MOBILE FIRST DESIGN</h5>
+          <p class="text-secondary small">Optimized for the best possible user experience on mobile devices.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 text-center">
+        <div class="feature-card p-4 h-100">
+          <div class="icon-blob bg-yellow-subtle text-warning mb-4 mx-auto"><i class="bi bi-cloud-arrow-down fs-3"></i></div>
+          <h5 class="fw-bold mb-3">ULTRA FAST DOWNLOAD</h5>
+          <p class="text-secondary small">Instant view or download from our ultra-fast servers.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 text-center">
+        <div class="feature-card p-4 h-100">
+          <div class="icon-blob bg-red-subtle text-danger mb-4 mx-auto"><i class="bi bi-file-earmark-code fs-3"></i></div>
+          <h5 class="fw-bold mb-3">COOL PROJECTS</h5>
+          <p class="text-secondary small">Creative solutions and project ideas for students.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 text-center">
+        <div class="feature-card p-4 h-100">
+          <div class="icon-blob bg-teal-subtle text-success mb-4 mx-auto"><i class="bi bi-emoji-sunglasses fs-3"></i></div>
+          <h5 class="fw-bold mb-3">AWESOME SUPPORT TEAM</h5>
+          <p class="text-secondary small">We are always here to help. Contact us anytime.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  </section>
+
+  <section class="py-5" id="semesters">
+    <div class="container">
+      
+      <div class="text-center mb-5">
+        <h6 class="text-primary fw-bold text-uppercase ls-md">Study Material</h6>
+        <h2 class="fw-bold display-6">Select Your Semester</h2>
+        <div class="mx-auto mt-2" style="width: 60px; height: 3px; background: #0d6efd;"></div>
+      </div>
+
+      <div class="row g-4">
+
+        <div class="col-6 col-md-6 col-lg-3">
+          <div class="card h-100 shadow-sm border-0 semester-card">
+            <div class="card-body text-center p-4">
+              <div class="icon-circle bg-primary bg-opacity-10 text-primary mb-3"><span class="fw-bold fs-3">1</span></div>
+              <h5 class="fw-bold">1st Semester</h5>
+              <p class="text-secondary small mb-3">Physics/Chemistry Group</p>
+              <a href="first_semester.html" class="btn btn-sm btn-outline-primary rounded-pill w-100">View Notes</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+          <div class="card h-100 shadow-sm border-0 semester-card">
+            <div class="card-body text-center p-4">
+              <div class="icon-circle bg-primary bg-opacity-10 text-primary mb-3"><span class="fw-bold fs-3">2</span></div>
+              <h5 class="fw-bold">2nd Semester</h5>
+              <p class="text-secondary small mb-3">Maths-II & Engg. Graphics</p>
+              <a href="second_semester.html" class="btn btn-sm btn-outline-primary rounded-pill w-100">View Notes</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+          <div class="card h-100 shadow-sm border-0 semester-card">
+            <div class="card-body text-center p-4">
+              <div class="icon-circle bg-indigo text-indigo mb-3"><span class="fw-bold fs-3">3</span></div>
+              <h5 class="fw-bold">3rd Semester</h5>
+              <p class="text-secondary small mb-3">Data Structures & Digital</p>
+              <a href="third_semester.html" class="btn btn-sm btn-outline-indigo rounded-pill w-100">View Notes</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+          <div class="card h-100 shadow-sm border-0 semester-card">
+            <div class="card-body text-center p-4">
+              <div class="icon-circle bg-indigo text-indigo mb-3"><span class="fw-bold fs-3">4</span></div>
+              <h5 class="fw-bold">4th Semester</h5>
+              <p class="text-secondary small mb-3">DBMS & Operating Sys.</p>
+              <a href="fourth_semester.html" class="btn btn-sm btn-outline-indigo rounded-pill w-100">View Notes</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+          <div class="card h-100 shadow-sm border-0 semester-card">
+            <div class="card-body text-center p-4">
+              <div class="icon-circle bg-warning bg-opacity-10 text-warning mb-3"><span class="fw-bold fs-3">5</span></div>
+              <h5 class="fw-bold">5th Semester</h5>
+              <p class="text-secondary small mb-3">TOC, DBMS & Cyber Sec.</p>
+              <a href="fifth_semester.html" class="btn btn-sm btn-outline-warning rounded-pill w-100">View Notes</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+          <div class="card h-100 shadow-sm border-0 semester-card">
+            <div class="card-body text-center p-4">
+              <div class="icon-circle bg-warning bg-opacity-10 text-warning mb-3"><span class="fw-bold fs-3">6</span></div>
+              <h5 class="fw-bold">6th Semester</h5>
+              <p class="text-secondary small mb-3">Compiler Design & CN</p>
+              <a href="sixth_semester.html" class="btn btn-sm btn-outline-warning rounded-pill w-100">View Notes</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+          <div class="card h-100 shadow-sm border-0 semester-card">
+            <div class="card-body text-center p-4">
+              <div class="icon-circle bg-success bg-opacity-10 text-success mb-3"><span class="fw-bold fs-3">7</span></div>
+              <h5 class="fw-bold">7th Semester</h5>
+              <p class="text-secondary small mb-3">Electives & Minor Project</p>
+              <a href="seventh_semester.html" class="btn btn-sm btn-outline-success rounded-pill w-100">View Notes</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+          <div class="card h-100 shadow-sm border-0 semester-card">
+            <div class="card-body text-center p-4">
+              <div class="icon-circle bg-success bg-opacity-10 text-success mb-3"><span class="fw-bold fs-3">8</span></div>
+              <h5 class="fw-bold">8th Semester</h5>
+              <p class="text-secondary small mb-3">Major Project & Viva</p>
+              <a href="eighth_semester.html" class="btn btn-sm btn-outline-success rounded-pill w-100">View Notes</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-5" style="background-color: #f8f9fa;">
+      <div class="container">
+        
+        <div class="text-center mb-5">
+          <h6 class="text-primary fw-bold text-uppercase">Get In Touch</h6>
+          <h2 class="fw-bold display-6">Contact Us</h2>
+          <div class="mx-auto mt-2" style="width: 60px; height: 3px; background: #0d6efd;"></div>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+          <div class="col-lg-5">
+            <div class="card h-100 border-0 shadow-sm p-4">
+              <h4 class="fw-bold mb-4">Contact Information</h4>
+              
+              <div class="d-flex align-items-start mb-4">
+                <div class="bg-primary bg-opacity-10 p-3 rounded-circle text-primary me-3"><i class="bi bi-geo-alt-fill fs-5"></i></div>
+                <div><h6 class="fw-bold mb-1">Our Location</h6><p class="text-secondary small mb-0">RGPV Campus, Airport Road,<br>Bhopal, Madhya Pradesh 462033</p></div>
+              </div>
+
+              <div class="d-flex align-items-start mb-4">
+                <div class="bg-success bg-opacity-10 p-3 rounded-circle text-success me-3"><i class="bi bi-whatsapp fs-5"></i></div>
+                <div><h6 class="fw-bold mb-1">Chat on WhatsApp</h6><p class="text-secondary small mb-0">+91 89895 95022</p></div>
+              </div>
+
+              <div class="d-flex align-items-start">
+                <div class="bg-danger bg-opacity-10 p-3 rounded-circle text-danger me-3"><i class="bi bi-envelope-fill fs-5"></i></div>
+                <div><h6 class="fw-bold mb-1">Email Us</h6><p class="text-secondary small mb-0">support@rgpvnotes.in</p></div>
+              </div>
+
+              <div class="mt-4 rounded overflow-hidden">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3662.623307379896!2d77.35850231497236!3d23.32832898480119!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x397c663a3fa3b963%3A0x1031b67276705595!2sRajiv%20Gandhi%20Proudyogiki%20Vishwavidyalaya!5e0!3m2!1sen!2sin!4v1642157321000!5m2!1sen!2sin" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="card h-100 border-0 shadow-sm p-4">
+              <h4 class="fw-bold mb-4">Send Message</h4>
+              <form>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <div class="form-floating">
+                      <input type="text" class="form-control bg-light border-0" id="name" placeholder="Your Name">
+                      <label for="name">Your Name</label>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="form-floating">
+                      <input type="email" class="form-control bg-light border-0" id="email" placeholder="Email">
+                      <label for="email">Your Email</label>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <div class="form-floating">
+                      <select class="form-select bg-light border-0" id="subject">
+                        <option selected>Select Query Type</option>
+                        <option value="1">Notes Request</option>
+                        <option value="2">Report Error</option>
+                        <option value="3">Other</option>
+                      </select>
+                      <label for="subject">Subject</label>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <div class="form-floating">
+                      <textarea class="form-control bg-light border-0" placeholder="Message" id="message" style="height: 150px"></textarea>
+                      <label for="message">Your Message</label>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-primary btn-lg w-100 rounded-pill"><i class="bi bi-send-fill me-2"></i> Send Message</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+  </section>
+
+  <footer class="bg-dark text-light pt-5 pb-3">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-3">
+          <h3>About RGPV Notes</h3>
+          <p>RGPV Notes provides handwritten notes, PDFs, and previous year questions to help students excel in their studies.</p>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h3>Quick Links</h3>
+          <ul class="list-unstyled">
+            <li><a href="#home" class="text-light text-decoration-none">Home</a></li>
+            <li><a href="#about" class="text-light text-decoration-none">About</a></li>
+            <li><a href="#contact" class="text-light text-decoration-none">Contact</a></li>
+            <li><a href="privacypolicy.html" class="text-light text-decoration-none">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h3>Contact Us</h3>
+          <p>Email: <a href="mailto:info@rgpvnotes.com" class="text-light">info@rgpvnotes.com</a></p>
+          <p>Phone: +91 12345 67890</p>
+          <div class="mt-2 d-flex gap-3">
+            <a href="https://www.facebook.com/" class="text-light" aria-label="Facebook"><svg width="22" height="22" fill="currentColor" viewBox="0 0 24 24"><path d="M22 12.07C22 6.486 17.523 2 12 2S2 6.486 2 12.07C2 17.1 5.656 21.128 10.438 22v-7.03H7.898v-2.9h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.242 0-1.63.772-1.63 1.562v1.875h2.773l-.443 2.9h-2.33V22C18.344 21.128 22 17.1 22 12.07z"/></svg></a>
+            <a href="https://x.com/" class="text-light" aria-label="X (Twitter)"><svg width="22" height="22" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2H21l-6.518 7.451L22 22h-6.828l-5.36-7.035L3.8 22H1l6.974-7.979L2 2h6.914l4.844 6.375L18.244 2z"/></svg></a>
+            <a href="https://www.instagram.com/" class="text-light" aria-label="Instagram"><svg width="22" height="22" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 1.366.062 2.633.343 3.608 1.318.975.975 1.256 2.242 1.318 3.608.058 1.266.07 1.646.07 4.84s-.012 3.574-.07 4.84c-.062 1.366-.343 2.633-1.318 3.608-.975.975-2.242 1.256-3.608 1.318-1.266.058-1.646.07-4.84.07s-3.574-.012-4.84-.07c-1.366-.062-2.633-.343-3.608-1.318-.975-.975-1.256-2.242-1.318-3.608-.058-1.266-.07-1.646-.07-4.84s.012-3.574.07-4.84c.062-1.366.343-2.633 1.318-3.608.975-.975 2.242-1.256 3.608-1.318 1.266-.058 1.646-.07 4.84-.07z"/><circle cx="12" cy="12" r="3.5"/></svg></a>
+            <a href="https://www.linkedin.com/" class="text-light" aria-label="LinkedIn"><svg width="22" height="22" fill="currentColor" viewBox="0 0 24 24"><path d="M4.98 3.5C4.98 4.88 3.88 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM0 8h5v16H0V8zm7.5 0h4.8v2.2h.07c.67-1.27 2.3-2.6 4.73-2.6 5.06 0 6 3.33 6 7.66V24h-5v-7.2c0-1.72-.03-3.93-2.4-3.93-2.4 0-2.77 1.87-2.77 3.8V24h-5V8z"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <hr class="bg-light">
+      <p class="small mt-2">Disclaimer : This is not an RGPV official site. We do not take any liability for the correctness of material we provide or host. For any legal or business queries please contact us on contact@rgpvnotes.in with your official email.</p>
+    </div>
+  </footer>
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+
+    /* --- 1. BLACK BODY --- */
+    body {
+        background-color: #000000; /* Pitch Black Background */
+        color: #ffffff; /* Text White taki dikhe */
+        padding-top: 0; /* Fixed navbar ke liye padding 0 rakhi hai taki hero section top se start ho */
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    /* --- 2. NAVBAR STYLING --- */
+    /* Default State: Transparent */
+    .scrolled-nav {
+        background-color: transparent !important;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        transition: all 0.4s ease-in-out;
+    }
+
+    /* Scrolled State: Black Background */
+    .scrolled-nav.bg-active {
+        background-color: #000000 !important; /* Jet Black */
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1); /* Halka sa border niche */
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+
+    /* Links Styling */
+    .navbar-dark .navbar-nav .nav-link {
+        color: rgba(255, 255, 255, 0.8) !important;
+        font-weight: 500;
+    }
+    .navbar-dark .navbar-nav .nav-link:hover,
+    .navbar-dark .navbar-nav .nav-link.active {
+        color: #fff !important;
+    }
+
+    /* Mobile Menu Fix */
+    @media (max-width: 991px) {
+        .navbar-collapse {
+            background-color: #111; /* Mobile me menu khule to dark grey */
+            padding: 15px;
+            margin-top: 10px;
+            border-radius: 8px;
+            border: 1px solid #333;
+        }
+    }
